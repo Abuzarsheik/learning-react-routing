@@ -1,0 +1,25 @@
+
+ul {
+  display: flex;
+  gap: 10px;
+  cursor: pointer;
+  list-style: none;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+  
+}
+.nav-link{
+  text-decoration: none;
+}
+
+h1{
+  justify-content: center;
+  display: flex;
+  align-items: center;
+}
+
+.active{
+    color: red;
+    background-color: aqua;
+}
